@@ -1,0 +1,6 @@
+# 베이스 이미지
+FROM ubuntu:latest
+
+RUN echo SHELL FORM
+RUN ["echo", "EXEC FORM"]
+RUN ["bash", "-c", "echo 'EXEC FORM over SHELL'"]
